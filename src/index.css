@@ -1,0 +1,19 @@
+.movie-poster img {
+    border-radius: 2rem;
+    width: 19rem;
+
+}
+
+.movies-container {
+    width: 19rem;
+}
+
+.movie-name-rating {
+    display: flex;
+    justify-content: space-between;
+}
+
+.like-dislike-container {
+    display: flex;
+    gap: 1rem;
+}
